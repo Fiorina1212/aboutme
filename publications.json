@@ -46,13 +46,6 @@
     "url": "https://arxiv.org/abs/2605.10347"
   },
   {
-    "title": "From Constraint to Guidance: Progressive Process Rewards for GUI Agents",
-    "authors": "Chaoran Zhang, Wanxia Cao, Yuhan Chen, Pengzhi Gao, Long Zhang, Kun Huang, Wei Liu, Jian Luan, Heng Qu, Chenliang Li, Lixin Zou",
-    "venue": "Under Review (2026)",
-    "year": 2026,
-    "selected": false
-  },
-  {
     "title": "Mixture of In-Context Experts Enhance LLMs' Long Context Awareness",
     "authors": "Hongzhan Lin*, Ang Lv*, Yuhan Chen*, Chen Zhu, Yang Song, Hengshu Zhu, Rui Yan",
     "venue": "NeurIPS 2024",

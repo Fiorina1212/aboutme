@@ -2,11 +2,11 @@
 
 Live site: https://fiorina1212.github.io/aboutme/
 
-A responsive, dependency-free academic homepage for Yuhan Chen. Includes all 15 publications from the supplied CV, research experience, education, publication filters, a persistent light/dark theme. Text and publications remain accessible without JavaScript.
+A responsive, dependency-free academic homepage for Yuhan Chen. Includes 14 publications, research experience, education, publication filters, and a persistent light/dark theme. Text and publications remain accessible without JavaScript.
 
 ## Update content
 
-- Edit `publications.json` for titles, authors, venues, descriptions, and verified paper/code links. `selected` controls the Selected filter.
+- Edit `publications.json` for titles, authors, venues, descriptions, and verified paper/code links.
 - Edit `scripts/build.py` for the biography, research interests, experience, education, updates, and profile links.
 - Run `python3 scripts/build.py` to regenerate `index.html`, then commit and push the generated file.
 - Edit `styles.css` for visual changes. The profile photo is stored in `assets/portrait.jpg`.
