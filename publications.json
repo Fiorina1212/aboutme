@@ -1,0 +1,127 @@
+[
+  {
+    "title": "STEP: Success-Rate-Aware Trajectory-Efficient Policy Optimization",
+    "authors": "Yuhan Chen, Yuxuan Liu, Long Zhang, Pengzhi Gao, Jian Luan, Wei Liu",
+    "venue": "ACL 2026 Findings",
+    "year": 2026,
+    "selected": true,
+    "url": "https://arxiv.org/abs/2511.13091",
+    "description": "Sample-efficient multi-turn RL with success-rate-aware trajectory allocation, weighted advantage estimation, and step-level augmentation. Improves task success rates by 12.8–34.4% relative to GiGPO on OSWorld and AndroidWorld, with a 1.74× per-iteration speedup over trajectory-level GRPO."
+  },
+  {
+    "title": "GSAR: Goal-State-Anchor Rewards for Mobile GUI Agents with Self-Evolving Data Synthesis",
+    "authors": "Long Zhang, Yuhan Chen, Chaoran Zhang, Wanxia Cao, Kun Huang, Pengzhi Gao, Wei Liu, Jian Luan, Chenliang Li, Lixin Zou",
+    "venue": "EMNLP 2026 Main",
+    "year": 2026,
+    "selected": true,
+    "url": "https://arxiv.org/abs/2608.22847",
+    "description": "A scalable reward framework combining goal-state visual anchors and self-evolving data synthesis for online GUI agent training, with over 90% accuracy in offline trajectory verification.",
+    "note": "Role:  Idea Originator & Intern Mentor"
+  },
+  {
+    "title": "HoPE: A Novel Positional Encoding Without Long-Term Decay for Enhanced Context Awareness and Extrapolation",
+    "authors": "Yuhan Chen, Ang Lv, Jian Luan, Bin Wang, Wei Liu",
+    "venue": "ACL 2025 · Main",
+    "year": 2025,
+    "selected": true,
+    "url": "https://aclanthology.org/2025.acl-long.1123/",
+    "description": "High-frequency rotary positional encoding that improves context awareness and length extrapolation. Validated on a 3B LLM pretrained on 500B tokens, with extrapolation from an 8K training context to 32K tokens.",
+    "highlight": true
+  },
+  {
+    "title": "Fortify the Shortest Stave in Attention: Enhancing Context Awareness of Large Language Models for Effective Tool-Use",
+    "authors": "Yuhan Chen*, Ang Lv*, Ting-En Lin, Changyu Chen, Yuchuan Wu, Fei Huang, Yongbin Li, Rui Yan",
+    "venue": "ACL 2024 Main",
+    "year": 2024,
+    "selected": true,
+    "url": "https://aclanthology.org/2024.acl-long.601/",
+    "description": "Attention Buckets: training-free inference augmentation using complementary attention patterns from distinct RoPE bases. Enables a 7B model to reach GPT-4-comparable performance on ToolBench."
+  },
+  {
+    "title": "How Mobile World Model Guides GUI Agents?",
+    "authors": "Weikai Xu, Kun Huang, Yunren Feng, Jiaxing Li, Yuhan Chen, Yuxuan Liu, Zhizheng Jiang, Pengzhi Gao, Wei Liu, Jian Luan, Xiaolin Hu, Bo An",
+    "venue": "Under Review (2026)",
+    "year": 2026,
+    "selected": false,
+    "url": "https://arxiv.org/abs/2605.10347"
+  },
+  {
+    "title": "From Constraint to Guidance: Progressive Process Rewards for GUI Agents",
+    "authors": "Chaoran Zhang, Wanxia Cao, Yuhan Chen, Pengzhi Gao, Long Zhang, Kun Huang, Wei Liu, Jian Luan, Heng Qu, Chenliang Li, Lixin Zou",
+    "venue": "Under Review (2026)",
+    "year": 2026,
+    "selected": false
+  },
+  {
+    "title": "Mixture of In-Context Experts Enhance LLMs' Long Context Awareness",
+    "authors": "Hongzhan Lin*, Ang Lv*, Yuhan Chen*, Chen Zhu, Yang Song, Hengshu Zhu, Rui Yan",
+    "venue": "NeurIPS 2024",
+    "year": 2024,
+    "selected": false,
+    "url": "https://arxiv.org/abs/2406.19598"
+  },
+  {
+    "title": "Batch-ICL: Effective, Efficient, and Order-Agnostic In-Context Learning",
+    "authors": "Kaiyi Zhang*, Ang Lv*, Yuhan Chen, Hansen Ha, Tao Xu, Rui Yan",
+    "venue": "ACL 2024 Findings",
+    "year": 2024,
+    "selected": false,
+    "url": "https://aclanthology.org/2024.findings-acl.638/",
+    "code": "https://github.com/Cardinalere/Batch-ICL"
+  },
+  {
+    "title": "An Analysis and Mitigation of the Reversal Curse",
+    "authors": "Ang Lv, Kaiyi Zhang, Shufang Xie, Quan Tu, Yuhan Chen, Ji-Rong Wen, Rui Yan",
+    "venue": "EMNLP 2024 Main",
+    "year": 2024,
+    "selected": false,
+    "url": "https://aclanthology.org/2024.emnlp-main.754/",
+    "code": "https://github.com/trestad/mitigating-reversal-curse"
+  },
+  {
+    "title": "Learning to Generate Style-Specific Adapters for Stylized Dialogue Generation",
+    "authors": "Jinpeng Li, Yuhan Chen, Pengfei Wu, Yingce Xia, Shufang Xie, Dongyan Zhao, Rui Yan",
+    "venue": "NLPCC 2024",
+    "year": 2024,
+    "selected": false
+  },
+  {
+    "title": "MIN: Multi-Channel Interaction Network for Drug-Target Interaction With Protein Distillation",
+    "authors": "Shuqi Li, Shufang Xie, Hongda Sun, Yuhan Chen, Tao Qin, Tianjun Ke, Rui Yan",
+    "venue": "IEEE 2024",
+    "year": 2024,
+    "selected": false
+  },
+  {
+    "title": "Interpreting Key Mechanisms of Factual Recall in Transformer-Based Language Model",
+    "authors": "Ang Lv*, Yuhan Chen*, Kaiyi Zhang*, Yulong Wang, Lifeng Liu, Ji-Rong Wen, Jian Xie, Rui Yan",
+    "venue": "2024",
+    "year": 2024,
+    "selected": false,
+    "url": "https://arxiv.org/abs/2403.19521"
+  },
+  {
+    "title": "PEN: Prediction-Explanation Network to Forecast Stock Price Movement with Better Explainability",
+    "authors": "Shuqi Li*, Weiheng Liao*, Yuhan Chen*, Rui Yan",
+    "venue": "AAAI 2023",
+    "year": 2023,
+    "selected": false,
+    "code": "https://github.com/Shuqi-li/PEN"
+  },
+  {
+    "title": "DialoGPS: Dialogue Path Sampling in Continuous Semantic Space for Data Augmentation in Multi-Turn Conversations",
+    "authors": "Ang Lv, Jinpeng Li, Yuhan Chen, Gao Xing, Ji Zhang, Rui Yan",
+    "venue": "ACL 2023 Main",
+    "year": 2023,
+    "selected": false,
+    "url": "https://aclanthology.org/2023.acl-long.70/",
+    "code": "https://github.com/trestad/DialoGPS"
+  },
+  {
+    "title": "Debiased, Longitudinal and Coordinated Drug Recommendation through Multi-Visit Clinic Records",
+    "authors": "Hongda Sun, Shufang Xie, Shuqi Li, Yuhan Chen, Ji-Rong Wen, Rui Yan",
+    "venue": "NeurIPS 2022",
+    "year": 2022,
+    "selected": false
+  }
+]
