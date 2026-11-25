@@ -11,18 +11,32 @@ themeButton.addEventListener('click', () => {
   try { localStorage.setItem('theme', next); } catch (_) {}
   describeTheme();
 });
-document.querySelector('.publication-filters').hidden = false;
 const papers = [...document.querySelectorAll('.paper')];
-document.querySelectorAll('[data-filter]').forEach(button => {
-  button.addEventListener('click', () => {
-    const filter = button.dataset.filter;
-    document.querySelectorAll('[data-filter]').forEach(other => {
-      other.classList.toggle('active', other === button);
-      other.setAttribute('aria-pressed', String(other === button));
-    });
-    papers.forEach(paper => {
-      paper.hidden = !(filter === 'all' || (filter === '2026' && paper.dataset.year === '2026') || (filter === 'earlier' && Number(paper.dataset.year) < 2026));
-    });
-    document.querySelector('#filter-status').textContent = `${papers.filter(p => !p.hidden).length} publications shown`;
+const filterButtons = [...document.querySelectorAll('[data-filter]')];
+function filterPublications(filter) {
+  filterButtons.forEach(button => {
+    const active = button.dataset.filter === filter;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
   });
+  papers.forEach(paper => {
+    paper.hidden = !(filter === 'all' ||
+      (filter === 'selected' && paper.dataset.selected === 'true'));
+  });
+  document.querySelector('#filter-status').textContent = `${papers.filter(p => !p.hidden).length} publications shown`;
+}
+filterButtons.forEach(button => {
+  button.addEventListener('click', () => filterPublications(button.dataset.filter));
 });
+filterPublications('selected');
+document.querySelector('.publication-filters').hidden = false;
+// Reveal papers reached from News, including papers outside the Selected list.
+function revealLinkedPaper(hash) {
+  const target = papers.find(paper => `#${paper.id}` === hash);
+  if (target?.hidden) filterPublications('all');
+}
+document.querySelectorAll('a[href^="#paper-"]').forEach(link => {
+  link.addEventListener('click', () => revealLinkedPaper(link.getAttribute('href')));
+});
+revealLinkedPaper(location.hash);
+window.addEventListener('hashchange', () => revealLinkedPaper(location.hash));

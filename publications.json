@@ -6,7 +6,7 @@
     "year": 2026,
     "selected": true,
     "url": "https://arxiv.org/abs/2511.13091",
-    "description": "Sample-efficient multi-turn RL with success-rate-aware trajectory allocation, weighted advantage estimation, and step-level augmentation. Improves task success rates by 12.8–34.4% relative to GiGPO on OSWorld and AndroidWorld, with a 1.74× per-iteration speedup over trajectory-level GRPO."
+    "description": "STEP combines success-rate-aware sampling with step-level policy optimization for multi-turn RL. It improves sample efficiency and training stability on OSWorld and AndroidWorld, while accelerating training compared with trajectory-level GRPO."
   },
   {
     "title": "GSAR: Goal-State-Anchor Rewards for Mobile GUI Agents with Self-Evolving Data Synthesis",
@@ -15,8 +15,8 @@
     "year": 2026,
     "selected": true,
     "url": "https://arxiv.org/abs/2608.22847",
-    "description": "A scalable reward framework combining goal-state visual anchors and self-evolving data synthesis for online GUI agent training, with over 90% accuracy in offline trajectory verification.",
-    "note": "Role:  Idea Originator & Intern Mentor"
+    "description": "GSAR combines goal-state visual anchors with self-evolving data synthesis for GUI agent training. It provides scalable reward signals without task-specific rules and achieves over 90% accuracy in offline trajectory verification.",
+    "contribution": "Proposed the reward framework and mentored the first author."
   },
   {
     "title": "HoPE: A Novel Positional Encoding Without Long-Term Decay for Enhanced Context Awareness and Extrapolation",
@@ -25,7 +25,7 @@
     "year": 2025,
     "selected": true,
     "url": "https://aclanthology.org/2025.acl-long.1123/",
-    "description": "High-frequency rotary positional encoding that improves context awareness and length extrapolation. Validated on a 3B LLM pretrained on 500B tokens, with extrapolation from an 8K training context to 32K tokens.",
+    "description": "HoPE uses high-frequency rotary positional encoding to remove long-term decay constraints. It improves context awareness and length extrapolation, extending a 3B model trained with an 8K context to sequences of up to 32K tokens.",
     "highlight": true
   },
   {
@@ -35,7 +35,7 @@
     "year": 2024,
     "selected": true,
     "url": "https://aclanthology.org/2024.acl-long.601/",
-    "description": "Attention Buckets: training-free inference augmentation using complementary attention patterns from distinct RoPE bases. Enables a 7B model to reach GPT-4-comparable performance on ToolBench."
+    "description": "Attention Buckets combines complementary attention patterns from different RoPE bases without additional training. It improves context awareness for tool use and retrieval, enabling a 7B model to achieve GPT-4-comparable performance on ToolBench."
   },
   {
     "title": "How Mobile World Model Guides GUI Agents?",
@@ -43,7 +43,17 @@
     "venue": "Under Review (2026)",
     "year": 2026,
     "selected": false,
-    "url": "https://arxiv.org/abs/2605.10347"
+    "url": "https://arxiv.org/abs/2605.10347",
+    "description": "Studies how text-, image-, and code-based world models support mobile GUI agents. Generated trajectories benefit downstream training, while post-hoc self-reflection offers limited gains for overconfident agents."
+  },
+  {
+    "title": "From Constraint to Guidance: Progressive Process Rewards for GUI Agents",
+    "authors": "Chaoran Zhang, Wanxia Cao, Yuhan Chen, Pengzhi Gao, Long Zhang, Kun Huang, Wei Liu, Jian Luan, Heng Qu, Chenliang Li, Lixin Zou",
+    "venue": "WSDM 2027 Main · Accepted",
+    "year": 2027,
+    "selected": false,
+    "id": "paper-progressive-rewards",
+    "description": "PIECE combines action-space constraints and subtask reward guidance in a two-stage RL curriculum. Sub-GRPO enables finer-grained credit assignment, improving exploration efficiency and policy robustness on AndroidWorld and OSWorld."
   },
   {
     "title": "Mixture of In-Context Experts Enhance LLMs' Long Context Awareness",
@@ -51,7 +61,8 @@
     "venue": "NeurIPS 2024",
     "year": 2024,
     "selected": false,
-    "url": "https://arxiv.org/abs/2406.19598"
+    "url": "https://arxiv.org/abs/2406.19598",
+    "description": "MoICE dynamically routes attention heads across different RoPE angles, treating them as in-context experts. Training only the routers improves long-context understanding and generation while keeping the underlying language model frozen."
   },
   {
     "title": "Batch-ICL: Effective, Efficient, and Order-Agnostic In-Context Learning",
@@ -60,7 +71,8 @@
     "year": 2024,
     "selected": false,
     "url": "https://aclanthology.org/2024.findings-acl.638/",
-    "code": "https://github.com/Cardinalere/Batch-ICL"
+    "code": "https://github.com/Cardinalere/Batch-ICL",
+    "description": "Batch-ICL treats in-context learning as meta-optimization and aggregates information from separate one-shot computations. It removes sensitivity to example order, improves prediction quality, and reduces computation compared with standard multi-example prompting."
   },
   {
     "title": "An Analysis and Mitigation of the Reversal Curse",
@@ -69,29 +81,26 @@
     "year": 2024,
     "selected": false,
     "url": "https://aclanthology.org/2024.emnlp-main.754/",
-    "code": "https://github.com/trestad/mitigating-reversal-curse"
-  },
-  {
-    "title": "Learning to Generate Style-Specific Adapters for Stylized Dialogue Generation",
-    "authors": "Jinpeng Li, Yuhan Chen, Pengfei Wu, Yingce Xia, Shufang Xie, Dongyan Zhao, Rui Yan",
-    "venue": "NLPCC 2024",
-    "year": 2024,
-    "selected": false
+    "code": "https://github.com/trestad/mitigating-reversal-curse",
+    "description": "Analyzes why language models struggle to recall learned relations in reverse. It identifies next-token prediction as a source of this asymmetry and examines how training objectives affect the severity of the reversal curse."
   },
   {
     "title": "MIN: Multi-Channel Interaction Network for Drug-Target Interaction With Protein Distillation",
     "authors": "Shuqi Li, Shufang Xie, Hongda Sun, Yuhan Chen, Tao Qin, Tianjun Ke, Rui Yan",
-    "venue": "IEEE 2024",
-    "year": 2024,
-    "selected": false
+    "venue": "IEEE 2025",
+    "year": 2025,
+    "selected": false,
+    "description": "MIN combines protein residue selection with multiple interaction channels for drug-target prediction. It improves predictive performance on public datasets, while selected residues overlap with binding pockets and provide insight into model predictions.",
+    "url": "https://doi.org/10.1109/TCBBIO.2025.3549588"
   },
   {
-    "title": "Interpreting Key Mechanisms of Factual Recall in Transformer-Based Language Model",
+    "title": "Interpreting Key Mechanisms of Factual Recall in Transformer-Based Language Models",
     "authors": "Ang Lv*, Yuhan Chen*, Kaiyi Zhang*, Yulong Wang, Lifeng Liu, Ji-Rong Wen, Jian Xie, Rui Yan",
-    "venue": "2024",
+    "venue": "arXiv 2024",
     "year": 2024,
     "selected": false,
-    "url": "https://arxiv.org/abs/2403.19521"
+    "url": "https://arxiv.org/abs/2403.19521",
+    "description": "Analyzes how attention heads and MLPs retrieve and transform factual knowledge in language models. It identifies a final-layer mechanism that suppresses correct predictions and uses these insights to improve factual recall confidence."
   },
   {
     "title": "PEN: Prediction-Explanation Network to Forecast Stock Price Movement with Better Explainability",
@@ -99,7 +108,9 @@
     "venue": "AAAI 2023",
     "year": 2023,
     "selected": false,
-    "code": "https://github.com/Shuqi-li/PEN"
+    "code": "https://github.com/Shuqi-li/PEN",
+    "description": "PEN jointly models financial text and stock price sequences through shared representations. It predicts price movements while selecting relevant messages as explanations, improving both predictive accuracy and explanation quality on real-world datasets.",
+    "url": "https://doi.org/10.1609/aaai.v37i4.25648"
   },
   {
     "title": "DialoGPS: Dialogue Path Sampling in Continuous Semantic Space for Data Augmentation in Multi-Turn Conversations",
@@ -108,13 +119,16 @@
     "year": 2023,
     "selected": false,
     "url": "https://aclanthology.org/2023.acl-long.70/",
-    "code": "https://github.com/trestad/DialoGPS"
+    "code": "https://github.com/trestad/DialoGPS",
+    "description": "DialoGPS samples dialogue paths in a continuous semantic space using an extended Brownian Bridge. It generates coherent many-to-many augmentations for multi-turn conversations, helping dialogue models generalize beyond one-to-one context-response pairs."
   },
   {
     "title": "Debiased, Longitudinal and Coordinated Drug Recommendation through Multi-Visit Clinic Records",
     "authors": "Hongda Sun, Shufang Xie, Shuqi Li, Yuhan Chen, Ji-Rong Wen, Rui Yan",
     "venue": "NeurIPS 2022",
     "year": 2022,
-    "selected": false
+    "selected": false,
+    "description": "DrugRec combines causal deconfounding, patient history modeling, and drug-interaction constraints for medication recommendation. Experiments on MIMIC-III and MIMIC-IV show improved recommendation performance while accounting for potentially harmful interactions between drugs.",
+    "url": "https://papers.neurips.cc/paper_files/paper/2022/hash/b295b3a940706f431076c86b78907757-Abstract-Conference.html"
   }
 ]
