@@ -9,7 +9,7 @@ A responsive, dependency-free academic homepage for Yuhan Chen. Includes 14 publ
 - Edit `publications.json` for titles, authors, venues, descriptions, and verified paper/code links.
 - Edit `scripts/build.py` for the biography, research interests, experience, education, updates, and profile links.
 - Run `python3 scripts/build.py` to regenerate `index.html`, then commit and push the generated file.
-- Edit `styles.css` for visual changes. The profile photo is stored in `assets/portrait.jpg`.
+- Edit `styles.css` for visual changes. The profile photo is stored in `assets/portrait-hd.jpg`.
 
 ## GitHub Pages
 
